@@ -1,0 +1,1 @@
+import{t as c,c as a}from"./format-CoySE9G8.js";function u(e,n,o){const t=c(e,o?.in);if(isNaN(n))return a(e,NaN);if(!n)return t;const r=t.getDate(),s=a(e,t.getTime());s.setMonth(t.getMonth()+n+1,0);const i=s.getDate();return r>=i?s:(t.setFullYear(s.getFullYear(),s.getMonth(),r),t)}function h(e,n,o){return u(e,-n,o)}export{u as a,h as s};
